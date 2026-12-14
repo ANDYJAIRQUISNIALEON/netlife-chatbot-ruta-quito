@@ -5,12 +5,10 @@ Asistente turístico para el **Centro Histórico de Quito**. El turista dice dó
 Construido con **LangChain + Gemini** (solo por API, sin modelos locales).
 
 ## 🎥 Video del proyecto
-[PEGA AQUÍ EL LINK DEL VIDEO]
+https://drive.google.com/drive/folders/1TVisz3qhUFsjOKLJXVteUab-znzXAyEz?usp=sharing
 
 ## 👥 Integrantes
-- [Nombre 1]
-- [Nombre 2]
-- [Nombre 3]
+- ANDY QUISNIA LEON
 
 ## 🧠 Cómo funciona
 
@@ -43,8 +41,7 @@ Extras: mapa interactivo con `folium`, filtros de solo lugares gratis y viaje co
 
 1. **Clonar el repositorio**
    ```
-   git clone [URL DEL REPOSITORIO]
-   cd [NOMBRE DE LA CARPETA]
+   git clone https://github.com/ANDYJAIRQUISNIALEON/netlife-chatbot-ruta-quito.git
    ```
 2. **Crear un entorno virtual e instalar dependencias**
    ```

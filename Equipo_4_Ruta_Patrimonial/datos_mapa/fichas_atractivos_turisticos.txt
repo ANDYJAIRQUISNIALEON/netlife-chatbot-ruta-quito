@@ -1,0 +1,1259 @@
+FICHAS DE LUGARES — ATRACTIVOS TURÍSTICOS ACTIVOS DE QUITO
+Fuente: Geoportal del Municipio de Quito (atractivo_turismo_p), descargado el 01/12/2026.
+Formato: una ficha por lugar, separadas por "---". Los campos LATITUD y LONGITUD
+deben ir a la METADATA del chunk, no al texto que se convierte en embedding.
+
+---
+ID: ATR-001
+Nombre: Centro Cultural del Antiguo Círculo Militar
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Antiguo Círculo Militar de Quito, símbolo del neoclasicismo desde 1948, hoy es un museo que ofrece eventos gratuitos, promoviendo historia y cultura.
+Dirección: Venezuela 10-34 entre Mejía y Olmedo
+Horario: Martes a Domingo 09:00 a 16:00
+Admite mascotas: Si
+LATITUD: -0.219136
+LONGITUD: -78.510678
+---
+ID: ATR-003
+Nombre: Centro Cultural Itchimbía
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: Inaugurado en 2004, es un epicentro de arte y cultura, promoviendo la expresión artística y el intercambio cultural en un espacio único.
+Dirección: Iquique s/n - Parque Itchimbía
+Horario: Abren con eventos programados
+Admite mascotas: Si
+LATITUD: -0.220083
+LONGITUD: -78.501803
+---
+ID: ATR-004
+Nombre: Centro Cultural Metropolitano
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Con una historia que abarca siglos, este símbolo arquitectónico acoge diversas actividades culturales y artísticas, enriqueciendo el panorama cultural de la ciudad.
+Dirección: García Moreno y Espejo
+Horario: Miércoles a viernes 09:00 a 16:00 último ingreso 15:30 Sábados y domingos, de 10:00 a 17:00 último ingreso 16:30
+Admite mascotas: No
+LATITUD: -0.220200
+LONGITUD: -78.513243
+---
+ID: ATR-005
+Nombre: Casa Museo Carlota Jaramillo
+Categoría: Atractivo Cultural
+Parroquia: Calacalí
+Descripción: Celebra la vida y música de la "reina del pasillo ecuatoriano", explorando su legado y la historia del género. Una visita imperdible para conocer la riqueza cultural del Ecuador.
+Dirección: Parque Central, Juan Jose Flores E2-23 Calle 1
+Horario: Martes y miércoles de 9h00 - 15h00; jueves y viernes 10h00 - 15h00; sábados y domingos 10h00 - 17h00.
+Admite mascotas: No
+LATITUD: -0.001291
+LONGITUD: -78.513315
+---
+ID: ATR-006
+Nombre: Centro de Arte Contemporáneo de Quito
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Fomenta la reflexión y participación en el arte con exposiciones, talleres y charlas educativas, promoviendo la diversidad cultural en la ciudad.
+Dirección: Montevideo y Luis Dávila
+Horario: Martes a viernes de 10:30 a 17:30; sábados y domingos de 09:00 a 17:30
+Admite mascotas: No
+LATITUD: -0.211358
+LONGITUD: -78.506934
+---
+ID: ATR-008
+Nombre: Monumento Virgen de El Panecillo
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Ubicado en una elevación natural en Quito, ofrece una vista panorámica icónica de la ciudad desde 3.000 metros sobre el nivel del mar, destacado por su belleza y significado cultural.
+Dirección: El Panecillo, Gral Melchor Aymerich, Cumbre del Panecillo .
+Horario: Lunes a miércoles 09:00 a 17:00 Jueves a domingo 09:00 a 21:00
+Admite mascotas: No
+LATITUD: -0.228978
+LONGITUD: -78.518652
+---
+ID: ATR-009
+Nombre: Museo Alberto Mena Caamaño
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Inaugurado en 1957 en el antiguo cuartel General de Lima, destaca por su escena histórica de la masacre del 2 de Agosto de 1810. Ofrece recorridos especializados y exposiciones temporales que enriquecen la experiencia cultural.
+Dirección: Espejo, entre Benalcazar y García Moreno
+Horario: Martes a sábado 9:00 a 17:30 Domingo 10:00 a 16:00
+Admite mascotas: No
+LATITUD: -0.219876
+LONGITUD: -78.513271
+---
+ID: ATR-010
+Nombre: Museo Archivo de Arquitectura
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Vinculado al Colegio de Arquitectos de Pichincha, preserva y difunde la arquitectura y el urbanismo ecuatorianos, enriqueciendo el conocimiento y aprecio por el patrimonio del país.
+Dirección: Junín 610 y Ortíz Bilbao, Barrio San Marcos
+Horario: Martes a Viernes 09:00 a 18:00 sábados 10:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.223222
+LONGITUD: -78.509656
+---
+ID: ATR-011
+Nombre: Museo de Arte Colonial
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Establecido en 1914, este museo es uno de los más antiguos de la ciudad y destaca por su excepcional colección de Arte Religioso del siglo XVI al XIX.
+Dirección: Mejía y Cuenca
+Horario: Martes a Sábado 09:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.217647
+LONGITUD: -78.513050
+---
+ID: ATR-013
+Nombre: Museo Camilo Egas
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El epicentro de la Red Ecuatoriana de Museos, exhibe colecciones artísticas e históricas, fomentando el diálogo cultural a través de programas educativos y colaborativos.
+Dirección: Venezuela, N9-02, Esmeraldas
+Horario: Martes a viernes 08:30 a 17:00 sábados y feriados 10:00 a 16:00
+Admite mascotas: No
+LATITUD: -0.217409
+LONGITUD: -78.509259
+---
+ID: ATR-014
+Nombre: Museo del Carmen Alto
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Ofrece una ventana a la vida monástica de la Orden Carmelita Descalza de Quito y a la historia de Santa Mariana de Jesús, reflexionando sobre su legado religioso.
+Dirección: García Moreno y Rocafuerte
+Horario: Miércoles a viernes 08:30 a 16:30 último ingreso 16:00 Fines de semana y feriados 09:30 a 17:30 último ingreso 17:00
+Admite mascotas: No
+LATITUD: -0.222743
+LONGITUD: -78.515163
+---
+ID: ATR-015
+Nombre: Museo de La Defensa Casa de Sucre
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Ofrece una mirada íntima a la vida del Mariscal Antonio José de Sucre y su esposa Mariana Carcelén, a través de objetos personales y una museografía detallada.
+Dirección: Venezuela y Sucre
+Horario: Martes a domingo09:00 a 16:30
+Admite mascotas: No
+LATITUD: -0.221845
+LONGITUD: -78.513230
+---
+ID: ATR-016
+Nombre: Casa Museo Manuela Sáenz
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Fundada en 1994 por Don Carlos Álvarez Saá, rinde homenaje a la vida de Manuela Sáenz, destacando su relación con Simón Bolívar y su lucha por la libertad.
+Dirección: Junín y Montúfar, San Marcos
+Horario: Miércoles a domingo 10:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.222810
+LONGITUD: -78.510497
+---
+ID: ATR-018
+Nombre: Museo de La Ciudad
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Desde 1998, el Museo de la Ciudad de Quito, en el rehabilitado edificio del antiguo Hospital San Juan de Dios, exhibe la vida cotidiana de los habitantes de Quito desde la época aborigen hasta el siglo XX, a través de objetos que reflejan las artes, lo
+Dirección: García Moreno , Rocafuerte.
+Horario: De miércoles a viernes de 08:00 a 16:30 , sábados y domingos de 09:30 a 17:30
+Admite mascotas: No
+LATITUD: -0.222818
+LONGITUD: -78.515018
+---
+ID: ATR-019
+Nombre: Museo Franciscano del Padre Almeida
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Museo del Padre Almeida funciona en el interior del convento de San Diego. Aquí se exhiben obras de gran interés como el bello púlpito de la Virgen de Chichinquirá, el Cristo del Padre Almeida y la famosa obra de El Bosco, además ofrece un recorr
+Dirección: Gral. Francisco Farfán, Chimborazo, San Diego
+Horario: De lunes a sábado de: 09h00 a 13h00, 14h00 a 17h00. Domingo de: 09h00 a 13h00.
+Admite mascotas: No
+LATITUD: -0.223856
+LONGITUD: -78.522479
+---
+ID: ATR-020
+Nombre: Museo del Pasillo
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Celebra la diversidad cultural y musical del Ecuador, promoviendo respeto e igualdad entre todas las manifestaciones artísticas, ofreciendo una visión enriquecedora de la música ecuatoriana.
+Dirección: García Moreno N2-04, Bolívar.
+Horario: Martes a domingo 09h00 a 16h00
+Admite mascotas: No
+LATITUD: -0.222033
+LONGITUD: -78.514319
+---
+ID: ATR-021
+Nombre: Museo Fray Antonio Rodríguez
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: El antiguo monasterio colonial exhibe ornamentos litúrgicos, esculturas del siglo XVIII y platería sacra en honor a la virgen de Guápulo.
+Dirección: Guápulo, Plaza de Guápulo, N°27-138, Leónidas Plaza.
+Horario: Lunes a sábados 09:00 a 12:00, 14:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.200256
+LONGITUD: -78.475399
+---
+ID: ATR-022
+Nombre: Museo de Santo Domingo Fray Pedro Bedón
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El museo muestra la influencia de los Dominicos en la educación y cultura, con una valiosa colección de la Escuela Quiteña.
+Dirección: Flores y Bolívar, Santo Domingo
+Horario: Lunes a Viernes de 9:00 a 13:30 14:30 a 17:00 Sábados 9:00 a 14:00
+Admite mascotas: No
+LATITUD: -0.223609
+LONGITUD: -78.512039
+---
+ID: ATR-023
+Nombre: Museo Fray Pedro Gocial San Francisco
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Propiedad de la Orden Franciscana, exhibe obras del XVII y XVIII, incluyendo artistas como Bernardo de Legarda. Disfruta del coro y las torres de la Iglesia.
+Dirección: Cuenca 477 y Sucre
+Horario: lunes a sábado 09h00 a 17h00/domingo de 09h00 a 14h30
+Admite mascotas: No
+LATITUD: -0.219686
+LONGITUD: -78.515129
+---
+ID: ATR-024
+Nombre: Casa Museo María Augusta Urrutia
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Refleja el buen gusto y la generosidad de su dueña, María Augusta Urrutia, de 1921 a 1987. Muestra su vida influyente y su legado de ayuda a niños pobres desde los años treinta hasta el siglo XX.
+Dirección: García Moreno N2-60 entre Sucre y Bolívar.
+Horario: Martes a sábado de 10:00 a 16:00
+Admite mascotas: No
+LATITUD: -0.221539
+LONGITUD: -78.513907
+---
+ID: ATR-025
+Nombre: Museo Miguel de Santiago Convento de San Agustín
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El museo presenta arte colonial del XVII y XVIII, con obras de maestros como Miguel de Santiago y José Olmos "Pampite".
+Dirección: Chile 924 y Guayaquil.
+Horario: Lunes a viernes 09h00 a 12h30 y 14h00 a 17h00 sábados de 09h00 a 12h30
+Admite mascotas: No
+LATITUD: -0.220323
+LONGITUD: -78.510419
+---
+ID: ATR-027
+Nombre: Muñoz Mariño Museo y Galerías
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Ocupa una de las pocas casas coloniales en Quito, hogar-taller de las pintoras Brígida y Gertrudis Salas, hijas del artista Antonio Salas. Inaugurado en 2010 con respaldo municipal y el impulso de Oswaldo Muñoz Mariño.
+Dirección: Junín E2-27, San Marcos
+Horario: Miércoles a viernes 11h00 a 19h00 sábados, domingos y feriados 09h00 a 16h00
+Admite mascotas: No
+LATITUD: -0.223483
+LONGITUD: -78.509289
+---
+ID: ATR-028
+Nombre: Pambiliño Bosque Escuela
+Categoría: Atractivo Natural
+Parroquia: Pacto
+Descripción: Ofrece vivir la experiencia de recorrer los senderos de regeneración natura, gastronomía del bosque y sendero de Eco Restauración, donde podrán conocer varias fincas que implementan prácticas de restauración del ecosistema
+Dirección: Pacto
+LATITUD: 0.181886
+LONGITUD: -78.909696
+---
+ID: ATR-029
+Nombre: Museo del Banco Central del Ecuador
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El museo exhibe una selección de la historia monetaria de Ecuador, con 13 mil piezas numismáticas, notafílicas y filatélicas.
+Dirección: García Moreno y Sucre esquina
+Horario: Martes a viernes 09h00 a 17h00sábados, domingos y feriados 10h00 a 16h00
+Admite mascotas: No
+LATITUD: -0.221164
+LONGITUD: -78.513862
+---
+ID: ATR-031
+Nombre: Yaku Parque Mueso del Agua
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Desde 2005, el museo interactivo promueve una ciudadanía comprometida con el agua, explorando sus aspectos lúdicos, físicos, químicos, culturales, espirituales y sociales.
+Dirección: El Placer Oe11-271
+Horario: Lunes a Sábado 09:00 a 18:00 Domingo 09:00 a 14:00
+LATITUD: -0.217490
+LONGITUD: -78.518886
+---
+ID: ATR-033
+Nombre: Centro Cultural Pedro Vicente Maldonado - Planetario Instituto Geográfico Militar
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: El Centro Cultural "Pedro Vicente Maldonado" promueve el desarrollo educativo al resguardar y difundir la producción artística, cultural y científica del país. Ofrece un planetario y áreas expositivas sobre ciencias astronómicas y de la Tierra.
+Dirección: Seniergues y Gral. Telmo Paz y Miño (El Dorado)
+Horario: Lunes a viernes: 9:00/10:00/11:00/12:00/14:00/15:00 Sábados, Domingos y Feriados: 11:00/12:00/14:00/15:00
+Admite mascotas: No
+LATITUD: -0.214211
+LONGITUD: -78.494599
+---
+ID: ATR-034
+Nombre: Centro Cultural Mama Cuchara
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Bajo la Fundación Teatro Nacional Sucre, este centro musical ofrece instalaciones como estudio de grabación, biblioteca y aulas de ensayo, junto con el Auditorio "Raúl Garzón Guzmán" de 200 asientos.
+Dirección: Vicente Rocafuerte E3-215 y Chávez
+Horario: Lunes a viernes 09:00 a 16:00
+Admite mascotas: si
+LATITUD: -0.228764
+LONGITUD: -78.508812
+---
+ID: ATR-037
+Nombre: Teatro Bolívar
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Teatro Bolívar, máximo exponente del Art Déco en Ecuador, restaurado en un 85%, está plenamente operativo y en proceso de reactivación.
+Dirección: Calle Espejo y Guayaquil
+Horario: Lunes a sábado 09:00 a 18:00
+Admite mascotas: no
+LATITUD: -0.221479
+LONGITUD: -78.511015
+---
+ID: ATR-038
+Nombre: Teatro Sucre
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Inaugurado en 1886, el Teatro Nacional Sucre, de arquitectura neoclásica, es un puente entre el público y las artes escénicas, con 136 años de historia y capacidad para 665 personas.
+Dirección: Calle Manabí, entre Flores y Guayaquil
+Horario: Varían dependiendo de la función a presentarse
+Admite mascotas: si
+LATITUD: -0.219044
+LONGITUD: -78.508904
+---
+ID: ATR-039
+Nombre: Teatro Variedades
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Teatro Ernesto Albán, en honor al actor, acoge diversas expresiones artísticas con un aforo de 205 personas y una programación variada.
+Dirección: Plaza del Teatro, Calle Flores y Guayaquil
+Horario: Varían dependiendo de la función a presentarse
+Admite mascotas: si
+LATITUD: -0.219005
+LONGITUD: -78.508392
+---
+ID: ATR-045
+Nombre: INABIO - Instituto Nacional de Biodiversidad
+Categoría: Atractivo Cultural
+Parroquia: Iñaquito
+Descripción: El Instituto de Biodiversidad de Ecuador, adscrito al Ministerio del Ambiente, investiga y conserva los recursos naturales del país.
+Dirección: Pje. Rumipamba, Nro. 341 y Av. de los Shyris
+Horario: Lunes 08:00 a 16:45 Martes 09:00 a 16:30 Miércoles a viernes 09:00 a 16:00 Sábado 10:00 a 16.00
+LATITUD: -0.186125
+LONGITUD: -78.485585
+---
+ID: ATR-046
+Nombre: Jardín Botánico de Quito
+Categoría: Atractivo Cultural
+Parroquia: Iñaquito
+Descripción: Inaugurado en 2005, este centro es vital para la conservación y educación sobre la flora andina ecuatoriana, destacando sus orquidearios y jardines temáticos.
+Dirección: Parque La Carolina, pasaje Rumipamba, E6-264.
+Horario: Lunes a domingo 10:00 a 15:00
+Admite mascotas: si
+LATITUD: -0.186091
+LONGITUD: -78.485339
+---
+ID: ATR-047
+Nombre: Museo Aeronáutico y del Espacio de La FAE
+Categoría: Atractivo Cultural
+Parroquia: La Concepción
+Descripción: Desde 1972, este museo atesora la historia aeronáutica ecuatoriana con fotografías, uniformes y objetos que muestran su evolución.
+Dirección: Av. de la Prensa y Carlos Quinto - Zona Aérea
+Horario: Martes a domingo 09:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.135738
+LONGITUD: -78.493087
+---
+ID: ATR-048
+Nombre: Capilla del Hombre y Casa Museo Guayasamín
+Categoría: Atractivo Cultural
+Parroquia: Iñaquito
+Descripción: Desde 2002, este complejo cultural honra la obra y el pensamiento humanista de Oswaldo Guayasamín, generando patrimonio cultural para Ecuador.
+Dirección: Bellavista, Mariano Calvache, E18-94, Lorenzo Chávez.
+Horario: lunes a sábado 9:30 a 16:45
+Admite mascotas: No
+LATITUD: -0.190724
+LONGITUD: -78.469429
+---
+ID: ATR-049
+Nombre: Vivarium de Quito
+Categoría: Atractivo Cultural
+Parroquia: Iñaquito
+Descripción: El centro exhibe anfibios y reptiles, fomentando conciencia ambiental y eliminando miedos infundados, ofreciendo una experiencia única.
+Dirección: Parque La Carolina Av. Amazonas y Rumipamba
+Horario: Martes a domingos: 09:30 a 12:15 y 13:30 a 16:45
+Admite mascotas: Si
+LATITUD: -0.184905
+LONGITUD: -78.486833
+---
+ID: ATR-050
+Nombre: Museo Abya Yala
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: El museo, bajo la gestión de la Universidad Politécnica Salesiana, destaca la cultura amazónica y exhibe piezas arqueológicas ecuatorianas.
+Dirección: Av. 12 de Octubre 23-116 y Wilson, Edificio Centro Cultural Abya – Yala 1er Piso Torre Norte.
+Horario: De lunes a viernes de las 09:00 a 13:00 y de 14:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.207629
+LONGITUD: -78.489162
+---
+ID: ATR-051
+Nombre: Basílica del Voto Nacional
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: La Basílica del Voto Nacional es considerada como una de las máximas construcciones de estilo neogótico de Latinoamérica debido a su gran dimensión. El arquitecto francés Emilio Tarlier fue contratado para tan magnífica obra arquitectónica. Un el
+Dirección: San Juan, Carchi, Venezuela.
+Horario: Torres Lunes a domingo 09:00 a 17:00 Iglesia - Lunes a domingo: 07:00 a 19:00.
+Admite mascotas: No
+LATITUD: -0.214800
+LONGITUD: -78.507397
+---
+ID: ATR-052
+Nombre: Parque Arqueológico y Ecológico Rumipamba
+Categoría: Atractivo Cultural
+Parroquia: Iñaquito
+Descripción: El sitio, con 40 hectáreas, muestra arquitectura monumental y áreas de actividad desde el período Arcaico hasta Integración. Su Centro de Interpretación exhibe material arqueológico.
+Dirección: Ingreso por la calle Nuño de Valderrama y Av. Mariana de Jesús. Junto a la Casa de la Música
+Horario: Miércoles a domingos de 09:00 a 16:00 - último ingreso 15h00
+LATITUD: -0.183449
+LONGITUD: -78.501740
+---
+ID: ATR-053
+Nombre: Casa Museo Trude Sojka
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: La galería, fundada en 2009 por la familia de la artista Trude Sojka, exhibe sus obras y promueve nuevos artistas, talleres de arte y eventos culturales.
+Dirección: Pasaje Müller N24J y Toledo
+Horario: Previa cita 10:00 a 13:00 15:00 a 17:00
+Admite mascotas: Si
+LATITUD: -0.205608
+LONGITUD: -78.482803
+---
+ID: ATR-054
+Nombre: Centro Cultural Benjamín Carrión
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: La institución, adscrita a la Secretaría de Cultura del Municipio de Quito, es una entidad sin fines de lucro. La casa, de estilo neocolonial, fue propiedad del escritor Manuel Benjamín Carrión Mora durante las décadas del cuarenta y cincuenta.
+Dirección: Jorge Washington E2-42 y Ulpiano Páez
+Horario: Lunes a viernes 08:00 a 16:30
+Admite mascotas: No
+LATITUD: -0.205156
+LONGITUD: -78.497962
+---
+ID: ATR-057
+Nombre: Complejo Arqueológico Tulipe
+Categoría: Atractivo Cultural
+Parroquia: Nanegalito
+Descripción: Un santuario subtropical donde los antiguos pobladores Yumbos plasmaron su arquitectura y geometría en un centro ceremonial (piscinas), que es la evidencia arqueológica para honrar a sus dioses (Luna, Tierra, Agua).
+Dirección: Ubicado en la Parroquia Nanegalito, Kilómetro 60 de la Vía Calacalí – La Independencia, luego desviarse por la vía La Armenia- Pacto, 9 km hasta Tulipe, siguiendo la vía asfaltada.
+Horario: miércoles a domingo de 09:00 a 17:00. último ingreso 16:00
+Admite mascotas: No
+LATITUD: 0.087281
+LONGITUD: -78.736798
+---
+ID: ATR-058
+Nombre: Complejo Arqueológico Tulipe
+Categoría: Atractivo Cultural
+Parroquia: Gualea
+Descripción: El Museo de Sitio y Centro Ceremonial Tulipe está compuesto por salas de exhibición que muestran el medio ambiente y la ubicación geográfica de Tulipe; las evidencias ancestrales como cerámicas, estratigrafía y arquitectura piramidal y las tareas c
+Dirección: Ubicado en la Parroquia Nanegalito, Kilómetro 60 de la Vía Calacalí – La Independencia, luego desviarse por la vía La Armenia- Pacto, 9 km hasta Tulipe, siguiendo la vía asfaltada.
+Horario: miércoles a domingo de 09:00 a 16:00.
+Admite mascotas: No
+LATITUD: 0.087281
+LONGITUD: -78.736798
+---
+ID: ATR-062
+Nombre: Mindalae Museo Etnohistórico De Artesanías Del Ecuador
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: Espacio cultural dedicado a la preservación y exhibición del patrimonio artesanal ecuatoriano, destacando la cosmovisión, técnicas ancestrales y la conexión entre comunidades indígenas y el entorno natural.
+Dirección: Reina Victoria, N 26-166, La Niña.
+Horario: 9:30 a 17:30
+Admite mascotas: No
+LATITUD: -0.198969
+LONGITUD: -78.487575
+---
+ID: ATR-064
+Nombre: Museo de Sitio Intiñan
+Categoría: Atractivo Cultural
+Parroquia: San Antonio
+Descripción: El Museo Inti Ñan ofrece un recorrido interactivo sobre historia ancestral y fenómenos naturales, con ejemplos didácticos y observación del camino del sol en el Acoratene.
+Dirección: Manuel Córdova Galarza Oe1-139 km. 13 1/2
+Horario: Lunes a domingo 09h30 a 17h00
+Admite mascotas: No
+LATITUD: -0.000733
+LONGITUD: -78.454535
+---
+ID: ATR-065
+Nombre: Ciudad Mitad del Mundo
+Categoría: Atractivo Cultural
+Parroquia: San Antonio
+Descripción: La Ciudad Mitad del Mundo ofrece 19 atracciones que exploran la historia, cultura y tradición ecuatorianas, incluyendo la Experiencia del Cacao y el Planetario.
+Dirección: Av. Manuel Córdova Galarza y Equinoccial San Antonio de Pichincha
+Horario: Lunes a Viernes. 9:00 a 17:00 ; Sábados y Domingos. 9:00 a 18:00
+Admite mascotas: Si
+LATITUD: -0.001977
+LONGITUD: -78.455676
+---
+ID: ATR-066
+Nombre: Iglesia El Belén
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: La Iglesia de El Belén, parte importante de la historia de Quito, es conocida como la más antigua, aunque su construcción data de 1694.
+Dirección: Parque Alameda, Luis Sodiro # 550, Felipe Borja.
+Horario: Para consultas, el despacho parroquial atiende los martes, jueves y domingos de 10h00 a 15h00, con misas en los mismos días a las 10h00 y 11h00
+Admite mascotas: No
+LATITUD: -0.213264
+LONGITUD: -78.501264
+---
+ID: ATR-067
+Nombre: Monumento a la Mitad del Mundo - Calacalí
+Categoría: Atractivo Cultural
+Parroquia: Calacalí
+Descripción: Erigido en 1979 con 10 metros de altura, marcaba la ubicación precisa de la línea ecuatorial antes de trasladarse a la Ciudad Mitad del Mundo.
+Dirección: Plaza equinoccial de Calacalí Entre las calles Juan José Flores, Simón Bolívar, Guayaquil y Jerónimo Carrión
+Horario: Lunes a domingo 05:00 a 00:00
+Admite mascotas: si
+LATITUD: -0.001576
+LONGITUD: -78.514118
+---
+ID: ATR-070
+Nombre: Mirador Cerro de la Luz
+Categoría: Atractivo Natural
+Parroquia: Puéllaro
+Descripción: Ofrece una vista panorámica del centro poblado de Puéllaro y barrio Alchipichí, rodeada de vegetación herbácea.
+Dirección: Barrio la Ciénega, La Rinconada.
+Horario: Fin de semana 7 a 18
+Admite mascotas: Si
+LATITUD: 0.056940
+LONGITUD: -78.403053
+---
+ID: ATR-074
+Nombre: Museo de Perucho
+Categoría: Atractivo Cultural
+Parroquia: Perucho
+Descripción: Contribuye al fortalecimiento de la identidad cultural ecuatoriana al preservar y difundir el patrimonio con exhibiciones de la Zona Peruchana - Ruta Escondida.
+Dirección: Mariscal Sucre s/n y Pedro de Puelles, Perucho.
+Horario: Sábado, Domingo y feriados de 9h00 a 17h00.
+LATITUD: 0.109195
+LONGITUD: -78.424367
+---
+ID: ATR-077
+Nombre: Casa Agave Ecuador
+Categoría: Atractivo Cultural
+Parroquia: Pomasqui
+Descripción: El primer museo en Ecuador dedicado a la cultura del agave andino honra a los Mishqueros, ofreciendo más de 15 años de investigación y valoración cultural.
+Dirección: Quishuar n3-29 y Casitagua, Pomasqui, Ecuador
+Horario: Martes a Domingo 11:00. - 17:00
+Admite mascotas: Si
+LATITUD: -0.045469
+LONGITUD: -78.456091
+---
+ID: ATR-079
+Nombre: Teatro México
+Categoría: Atractivo Cultural
+Parroquia: Chimbacalle
+Descripción: Originalmente un cine, es un símbolo histórico del cine mexicano y del ferrocarril en la vida de los quiteños en el siglo XX. Hoy, es uno de los teatros más modernos del país.
+Dirección: Calles Tomebamba y Antisana
+LATITUD: -0.239932
+LONGITUD: -78.516476
+---
+ID: ATR-081
+Nombre: Convento del Carmen Bajo
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Tras el terremoto de 1698, la iglesia del Carmen Bajo se trasladó de Latacunga a Quito. Finalizada en 1745, destacan sus claustros y fachada.
+Dirección: Venezuela, José Joaquín de Olmedo.
+Horario: Convento abre solo en Diciembre y bajo reservaciones
+Admite mascotas: No
+LATITUD: -0.218488
+LONGITUD: -78.510149
+---
+ID: ATR-082
+Nombre: Molinuco Refugio Ecológico Quito
+Categoría: Atractivo Natural
+Parroquia: Píntag
+Descripción: Ubicado en el entorno natural del Valle de Los Chillos, Molinuco Refugio Ecológico es un destino ideal para quienes buscan desconectarse de la ciudad y reconectarse con la naturaleza. Rodeado de bosque, cascadas y senderos interpretativos, este refugio
+Dirección: HHQV+MFH, Quito
+Horario: lunes a domingo de 08h00 a 17h00
+Admite mascotas: Si
+LATITUD: -0.332819
+LONGITUD: -78.425193
+---
+ID: ATR-083
+Nombre: Iglesia El Sagrario
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Vinculada a la Catedral Primada de Quito, la Capilla del Sagrario fue construida entre los siglos XVII y XVIII, finalizando en 1715 bajo la dirección del arquitecto José Jaime Ortiz.
+Dirección: Garcia Moreno, Eugenio Espejo.
+Horario: Abierta todos los días de 07:30 a 18:00.
+Admite mascotas: No
+LATITUD: -0.220595
+LONGITUD: -78.512748
+---
+ID: ATR-084
+Nombre: Iglesia El Tejar
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Erigida en el siglo XVIII, refleja la arquitectura colonial. Fray Francisco de Jesús Bolaños, inspirado en el convento principal de Quito, fue su constructor. Su fachada domina la calle, destacando en el paisaje urbano.
+Dirección: El Tejar, N5-153, Av. Mariscal Sucre.
+Horario: Convento abre bajo activaciones de gestores culturales
+Admite mascotas: No
+LATITUD: -0.213994
+LONGITUD: -78.517522
+---
+ID: ATR-085
+Nombre: Iglesia Compañía de Jesús
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El templo de la Compañía de Jesús de Quito, cumbre del barroco latinoamericano, fue construido entre 1605 y 1765 por jesuitas y artistas de la Escuela Quiteña.
+Dirección: García Moreno y Sucre
+Horario: Lunes a jueves de 9:30 a 18h30, Viernes de 9h30 a 17:30, Sábados y feriados de 9:30 a 16:00 y Domingos de 12:30 a 16:15.
+Admite mascotas: No
+LATITUD: -0.220921
+LONGITUD: -78.513659
+---
+ID: ATR-091
+Nombre: Catedral Metropolitana de Quito
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: La Catedral de Quito, sede de la Arquidiócesis Primada, destaca por su arquitectura histórica y su importancia religiosa en Ecuador.
+Dirección: Venezuela y Espejo.
+Horario: Lunes a Sábado: 09:30 a 17:00
+Admite mascotas: No
+LATITUD: -0.220456
+LONGITUD: -78.512573
+---
+ID: ATR-092
+Nombre: Iglesia de la Merced
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: La Iglesia de La Merced, de estilo barroco y morisco, destaca por sus muros incas y su torre de 47 metros, que alberga un reloj inglés de luna negra y siete campanas musicales.
+Dirección: Chile y Cuenca
+Horario: Lunes a sábado de 9:00 a 18:00
+Admite mascotas: No
+LATITUD: -0.218276
+LONGITUD: -78.513746
+---
+ID: ATR-094
+Nombre: Convento de San Francisco
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El complejo de San Francisco, del siglo XVI, incluye un templo, capillas y un convento en el Centro Histórico de Quito, con claustros mudéjares y una vasta colección de arte, destacando la Escuela Quiteña y una biblioteca franciscana.
+Dirección: Cuenca y Sucre .
+Horario: Lunes a Domingo 7:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.220507
+LONGITUD: -78.515126
+---
+ID: ATR-098
+Nombre: Iglesia de Santa Clara
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Convento presenta un interesante diseño arquitectónico con domo elíptico, cúpula ochavada, torre con campanario y retablos destacados en la iglesia.
+Dirección: Cuenca y Rocafuerte .
+Horario: Iglesia abierta solo para eucaristias de lunes a viernes. 07:00
+Admite mascotas: No
+LATITUD: -0.221950
+LONGITUD: -78.516249
+---
+ID: ATR-099
+Nombre: Iglesia de Santo Domingo
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El templo exhibe trabajos en cedro dorado y numerosas pinturas y tallas,hogar de la Virgen del Rosario.
+Dirección: Guayaquil S1-76 y Rocafuerte.
+Horario: Lunes a Domingo de 07:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.223761
+LONGITUD: -78.512482
+---
+ID: ATR-100
+Nombre: Iglesia de San Agustín
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El atrio, tallado en piedra del Pichincha, tiene 4 gradas únicas y la fachada refleja el Manierismo con órdenes clásicos en distintas partes.
+Dirección: Guayaquil N5-59 y Chile.
+Horario: lunes a domingo de 09h00 a 12h00
+Admite mascotas: No
+LATITUD: -0.220359
+LONGITUD: -78.510570
+---
+ID: ATR-101
+Nombre: Iglesia de Gúapulo
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: El Santuario Nuestra Señora de Guápulo, del siglo XVII, alberga el magnífico púlpito de Juan B. Menacho y obras de Miguel de Santiago.
+Dirección: Plaza de Guápulo N27-138 y Francisco Compte
+Horario: lunes a sábado 19h00; domingo 08h00, 10h00, 12h00 y 16h00
+Admite mascotas: No
+LATITUD: -0.199953
+LONGITUD: -78.475742
+---
+ID: ATR-102
+Nombre: Iglesia de Santa Teresita
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: La iglesia de Santa Teresita destaca en La Mariscal por su estilo neogótico y su altura, siendo uno de los edificios más importantes de este tipo en Quito.
+Dirección: Robles E4-27 y Av. 9 de Octubre.
+Horario: La entrada depende del horario de la eucarístia a la que asista 07:00 A 18:30
+Admite mascotas: No
+LATITUD: -0.204603
+LONGITUD: -78.496294
+---
+ID: ATR-104
+Nombre: Santuario de Nuestra Señora del Quinche
+Categoría: Atractivo Cultural
+Parroquia: El Quinche
+Descripción: En el Santuario, se detalla la fundación de los Misioneros Oblatos en 1884. El diseño del templo se basó en la Basílica de Santa María de Roma. Construido entre 1913 y 1924 por el padre Bruning, refleja estilos románticos y góticos. En 1944 se fun
+Dirección: El Quinche, Calle Bolívar, Entre Pichincha y Cuenca.
+Horario: Domingos 05h00 a 20h00
+Admite mascotas: No
+LATITUD: -0.110942
+LONGITUD: -78.296345
+---
+ID: ATR-115
+Nombre: Reserva de Alambi
+Categoría: Atractivo Natural
+Parroquia: Nono
+Descripción: La Reserva Alambi protege un espectacular bosque nublado en el valle de Tandayapa, corazón del Chocó Andino. Ubicada entre los 1.450 y 2.200 m s. n. m., esta reserva conserva más de 120 hectáreas de naturaleza, de las cuales más del 90% corresponde
+Dirección: Entrada Km 52 vía Calacalí-Nanegalito, Valle de Tandayapa, 4km antes de Nanegalito.
+Horario: Administrativo: Lunes a domingo 07:30 a 16:30 Huéspedes: 24h00
+Admite mascotas: No
+LATITUD: 0.030934
+LONGITUD: -78.681289
+---
+ID: ATR-116
+Nombre: Bellavista Cloud Forest
+Categoría: Atractivo Natural
+Parroquia: Nanegalito
+Descripción: Bellavista Cloud Forest es uno de los últimos refugios de bosque nublado, hogar de una extraordinaria diversidad de flora y fauna endémicas. Cada visita contribuye directamente a su conservación, permitiendo que más personas disfruten y protejan la m
+Dirección: Entrada Km 52 vía Calacalí-Nanegalito, Valle de Tandayapa.
+Horario: Administrativo: Lunes a domingo de 7:30 a 19:00 Huéspedes 24:00
+Admite mascotas: No
+LATITUD: -0.015763
+LONGITUD: -78.680824
+---
+ID: ATR-117
+Nombre: Reserva Mashpi Amagusa
+Categoría: Atractivo Natural
+Parroquia: Pacto
+Descripción: Propiedad privada de 130 hectáreas de bosque en recuperación, ubicada en la nueva Área Protegida de Importancia para Aves (IBA) Mashpi–Pachijal, en un rango altitudinal que va desde los 750 hasta los 1.700 m s. n. m.
+Dirección: Reserva Mashpi Amagusa junto al Mashpi Lodge.
+Horario: Administrativo: 06:00 a 15:00 Huéspedes: 24h00
+Admite mascotas: No
+LATITUD: 0.160132
+LONGITUD: -78.853134
+---
+ID: ATR-118
+Nombre: Reserva & Ecolodge Maquipucuna
+Categoría: Atractivo Natural
+Parroquia: Nanegal
+Descripción: Maquipucuna es una reserva de 6.000 hectáreas de exuberante bosque nublado que resguarda uno de los cinco puntos de mayor biodiversidad del planeta. Aquí habita el emblemático oso andino, convirtiendo a este destino en un lugar único.
+Dirección: Nanegal, Macquipucuna.
+Horario: Administrativo y reservas: Lunes a viernes 9:00 a 17:30 Huéspedes: 24h00 Bajo reservación con 48 horas de anticipación.
+Admite mascotas: No
+LATITUD: 0.124310
+LONGITUD: -78.629158
+---
+ID: ATR-119
+Nombre: Mashpi Lodge
+Categoría: Atractivo Natural
+Parroquia: Pacto
+Descripción: Mashpi Lodge es el escape perfecto para quienes buscan lujo en plena naturaleza. Sus ventanas panorámicas revelan imponentes montañas cubiertas de bosque nublado, ofreciendo una experiencia visual que enamora desde el primer instante.
+Dirección: Sector Amagusa.
+Horario: Lunes a viernes 08:00 a 19:00 Sábado: 10:00 a 19:00
+Admite mascotas: No
+LATITUD: 0.166565
+LONGITUD: -78.878113
+---
+ID: ATR-120
+Nombre: Mashpi Shungo
+Categoría: Atractivo Natural
+Parroquia: Pacto
+Descripción: Mashpi Shungo es la finca agroecológica que promueve la conservación de bosques, relaciones humanas y actividades sostenibles para garantizar soberanía alimentaria y energética.
+Dirección: Reserva Natural “Mashpi, Guaycuyacu y Saguangal”. Vía a San José de Mashpi, a 500m del pueblo.
+Horario: Lunes a sábado Tour 10 y 15h Bajo reservación
+Admite mascotas: No
+LATITUD: 0.182475
+LONGITUD: -78.912298
+---
+ID: ATR-121
+Nombre: Refugio Paz de Las Aves
+Categoría: Atractivo Natural
+Parroquia: Nanegalito
+Descripción: Este refugio de aves, creado por la familia Paz busca la protección del hábitat de diversas especies forestales como el Gallito de las Rocas y la Grallaria Gigantea. Los visitantes pueden disfrutar de la naturaleza y comida deliciosa.
+Dirección: Nanegalito
+Horario: 5:50 - 12:00 Tour de Aves Bajo reservación
+Admite mascotas: No
+LATITUD: 0.019924
+LONGITUD: -78.706861
+---
+ID: ATR-122
+Nombre: Reserva Orquideologica El Pahuma
+Categoría: Atractivo Natural
+Parroquia: Nono
+Descripción: La reserva tiene microclimas y un bosque nublado bien conservado, influenciado por el Chocó. Con 1.600 ha, ofrece turismo de observación de orquídeas y aves, y sitios culturales como cascadas.
+Dirección: Parroquia de Nono, Vía Calacali la Independencia, Km 43.
+Horario: Lunes a domingo 08h00 a 16h00
+Admite mascotas: No
+LATITUD: 0.025797
+LONGITUD: -78.632501
+---
+ID: ATR-124
+Nombre: Reserva Yanacocha
+Categoría: Atractivo Natural
+Parroquia: Nono
+Descripción: La reserva ecológica Yanacocha está gestionada por Jocotoco, y se ubica en la ladera occidental del Volcán Guagua Pichincha, es conocida como el hogar de una extraordinaria diversidad de aves de altura, incluido el zamarrito pechinegro.
+Dirección: Ladera oeste volcán Pichincha, ingreso desde la Av. Occidentel. por la Av. Machala, ingresando hacia la Mena del Hierro, vía a Nono.
+Horario: 7:00 - 15:30 último ingreso 11:30
+Admite mascotas: No
+LATITUD: -0.105051
+LONGITUD: -78.583448
+---
+ID: ATR-125
+Nombre: Comunidad Yunguilla
+Categoría: Atractivo Natural
+Parroquia: Calacalí
+Descripción: Yunguilla es una comunidad con un modelo de turismo comunitario y desarrollo regenerativo que integra la conservación del bosque nuboso con sistemas de economía solidaria y soberanía alimentaria sostenible. Ofrece tours y cuenta con emprendimientos l
+Dirección: Parroquia Rural de Calacali, Vía Calalacli la Independencia, Km 26.
+Horario: 08h00 a 16h00
+LATITUD: 0.020395
+LONGITUD: -78.551818
+---
+ID: ATR-126
+Nombre: Reserva Geobotánica Pululahua
+Categoría: Atractivo Natural
+Parroquia: Calacalí
+Descripción: La Reserva Geobotánica de Pululahua, única en el país, ofrece senderos, áreas de picnic y miradores para explorar en familia. La comunidad local brinda actividades recreativas, y hay lugares de interés como el mirador Ventanillas y los Hornos de cal
+Dirección: Vía E28 Calacalí - La Independencia,
+Horario: 09h00 a 18h00
+Admite mascotas: Si
+LATITUD: 0.025104
+LONGITUD: -78.483061
+---
+ID: ATR-127
+Nombre: Parque Nacional Antisana
+Categoría: Atractivo Natural
+Parroquia: Píntag
+Descripción: Es un destino natural emblemático ubicado en las estribaciones del majestuoso Volcán Antisana, considerado uno de los picos más altos de Ecuador. Este extenso espacio protegido ofrece un paisaje andino impresionante de páramo, lagunas glaciares como
+Dirección: Pintag - Mica
+Horario: 7h00 a 17h00
+Admite mascotas: No
+LATITUD: -0.549777
+LONGITUD: -78.156263
+---
+ID: ATR-128
+Nombre: Reserva Chakana- Hacienda Antisanilla
+Categoría: Atractivo Natural
+Parroquia: Píntag
+Descripción: La Reserva Chakana (Hacienda Antisanilla) es uno de los destinos de ecoturismo más espectaculares cerca de Quito, ideal para quienes buscan conexión con la naturaleza andina, senderismo interpretativo y observación de fauna emblemática como el cóndo
+Dirección: Pintag, vía de acceso a la R.E. Antisana
+Horario: 6h00 a 18h00
+Admite mascotas: No
+LATITUD: -0.444709
+LONGITUD: -78.312446
+---
+ID: ATR-130
+Nombre: Mercado Central de Quito
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Mercado Central de Quito, nacido en 1952 tras un incendio, destaca hoy por su gastronomía, con más del 60% de los comerciantes dedicados a esta área.
+Dirección: Av Pichincha, Barrio de San Blas
+Horario: de lunes a sabado 7:00 a 17:00 y domingo hasta las 13h00
+Admite mascotas: No
+LATITUD: -0.219903
+LONGITUD: -78.507061
+---
+ID: ATR-131
+Nombre: Mercado de San Francisco
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El mercado, cercano a la Plaza de San Francisco, ofrece no solo alimentos, sino también productos para curas y limpias, rescatando tradiciones andinas.
+Dirección: Calle Rocafuerte S/N y Chimborazo
+Horario: de lunes a sabado 7:00 a 17:00 y domingo hasta las 13h00
+Admite mascotas: No
+LATITUD: -0.219914
+LONGITUD: -78.518750
+---
+ID: ATR-132
+Nombre: Mercado Iñaquito (Mercado La Carolina)
+Categoría: Atractivo Cultural
+Parroquia: Iñaquito
+Descripción: El mercado de la Carolina, también llamado Iñaquito, se ha adaptado a la modernidad manteniendo precios bajos y una amplia oferta gastronómica y comercial.
+Dirección: Iñaquito S/N, Entre Villalengua y Pereira
+Horario: 7:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.171486
+LONGITUD: -78.486227
+---
+ID: ATR-133
+Nombre: Mercado la Floresta
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: El Mercado Agroecológico La Floresta destaca por la venta de productos orgánicos provenientes de huertos locales, fomentando la agricultura sostenible.
+Dirección: La Floresta, Galavis, 237, Andalucía / Isabela Católica
+Horario: Lunes a Sábado de 06h00 a 16h30; Días jueves de 06h00 a 16h30 venta de productos agroecológicos
+Admite mascotas: No
+LATITUD: -0.206705
+LONGITUD: -78.485396
+---
+ID: ATR-134
+Nombre: Mercado Santa Clara
+Categoría: Atractivo Cultural
+Parroquia: Belisario Quevedo
+Descripción: Desde 1951, el Mercado de Santa Clara ha evolucionado desde la periferia hasta el centro-norte de Quito, ofreciendo una variedad de alimentos y espacios para la venta de frutas, legumbres y comida preparada.
+Dirección: Antonio de Ulloa entre Ramires Dávalos y Versalles, Santa Clara.
+Horario: 7:00 a 17:00
+Admite mascotas: No
+LATITUD: -0.199749
+LONGITUD: -78.514473
+---
+ID: ATR-138
+Nombre: Museo Antropológico Antonio Santiana
+Categoría: Atractivo Cultural
+Parroquia: Belisario Quevedo
+Descripción: El Museo Antropológico Antonio Santiana MAAS ubicado en la Facultad de Filosofía, Letras y Ciencias de la Educación de la Universidad Central del Ecuador. El MAAS promueve la difusión y el conocimiento de los diversos asentamientos culturales encontr
+Dirección: Universidad Central del Ecuador, Facultad de Filosofía. Marchena y Carvajal
+Horario: lunes a viernes 09:00 a 16:00
+Admite mascotas: No
+LATITUD: -0.198578
+LONGITUD: -78.502196
+---
+ID: ATR-139
+Nombre: Cascada del Río Pita
+Categoría: Atractivo Natural
+Parroquia: Píntag
+Descripción: La Cascada del Río Pita es uno de los destinos naturales más impactantes cerca de Quito, con una impresionante caída de agua de aproximadamente 60 metros, este paraje ofrece una experiencia de contacto directo con la naturaleza a través de senderos e
+Dirección: Ubicada a 15 km de Sangolquí.
+Horario: 8h00 a 17h00
+LATITUD: -0.432755
+LONGITUD: -78.417441
+---
+ID: ATR-140
+Nombre: Jardín Alado
+Categoría: Atractivo Cultural
+Parroquia: Guangopolo
+Descripción: El Centro de Rescate se enfoca en la rehabilitación y liberación de animales silvestres, especialmente aves rapaces, promoviendo el respeto y amor por la naturaleza.
+Dirección: Av. Intervalles km 9
+Horario: sábados y domingos de 9:30 - 17:00 p.m
+Admite mascotas: Si
+LATITUD: -0.242118
+LONGITUD: -78.431897
+---
+ID: ATR-141
+Nombre: Museo de Ciencias de la Tierra de La Universidad Central
+Categoría: Atractivo Cultural
+Parroquia: Belisario Quevedo
+Descripción: El museo de "Ciencias de la Tierra" se encuentra en la Facultad de Ingeniería en Geología, Minas, Petróleo y Ambiental de la Universidad Central del Ecuador. Este material se encuentra expuesto al público en general y especialmente a los estudiantes
+Dirección: Universidad Central Del Ecuador, Facultad de Facultad de Ingeniería en Geología, Minas, Petróleos Y Ambiental. Av. América y Av. Universitaria
+Horario: lunes a viernes 09h00 a 16h:00
+Admite mascotas: No
+LATITUD: -0.197906
+LONGITUD: -78.505511
+---
+ID: ATR-144
+Nombre: Museo de la Defensa Templo de La Patria
+Categoría: Atractivo Cultural
+Parroquia: La Libertad
+Descripción: El "Templo de la Patria" en la ladera del Volcán Pichincha conmemora la gesta independentista de Ecuador en 1822, ofreciendo vistas panorámicas.
+Dirección: Av. de los Libertadores Oe13-997
+Horario: Lunes a domingo 09h00 a 17h30
+Admite mascotas: No
+LATITUD: -0.218861
+LONGITUD: -78.527499
+---
+ID: ATR-145
+Nombre: Museo de Sitio La Florida
+Categoría: Atractivo Cultural
+Parroquia: Cochapamba
+Descripción: El Museo de Sitio La Florida es la necrópolis de Quito, perteneció al período de Integración, se caracteriza por las tumbas de pozo profundo de hasta 16 metros de profundidad, en la que se evidencia de entierros múltiples. Los muertos eran adornados
+Dirección: Antonio Costas y Román. Barrio La Florida
+Horario: Miércoles a domingos de 09:00 a 17:00
+LATITUD: -0.146966
+LONGITUD: -78.507333
+---
+ID: ATR-146
+Nombre: Museo del Observatorio Astronómico de Quito
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: El Observatorio Astronómico de Quito, fundado en 1873, ha sido vital para la investigación en meteorología, sismología y astronomía.
+Dirección: Parque Alameda, Av. Gran Colombia, Av. 10 de agosto. Interior Parque la Alameda
+Horario: Lunes a viernes de 09:00 a 13:00 y de 14:00 a 17:00; sábados de 09:00 a 14:00
+Admite mascotas: No
+LATITUD: -0.214864
+LONGITUD: -78.502533
+---
+ID: ATR-147
+Nombre: Museo Interactivo de Ciencia MIC
+Categoría: Atractivo Cultural
+Parroquia: Chimbacalle
+Descripción: El MIC es un espacio de encuentro interactivo, participativo, experimental, creativo, ameno e inclusivo de la ciencia, en donde nos descubrimos a nosotros mismos y a nuestro entorno, a través de experiencias museológicas y educativas de gran impacto se
+Dirección: Chimbacalle Sincholagua y Av. Maldonado
+Horario: Miércoles a viernes 08h00 a 16h00 (último ingreso 15h00). Fines de semana y feriados: 09h00 a 17h00 (último ingreso 16h00)
+Admite mascotas: No
+LATITUD: -0.236334
+LONGITUD: -78.516032
+---
+ID: ATR-148
+Nombre: Plaza Grande
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: La Plaza de la Independencia alberga los cuatro poderes de la ciudad y destaca por su monumento a la independencia y sus jardines históricos.
+Dirección: García Moreno N5-16 entre Chile y Venezuela
+Horario: 24 horas abierto
+Admite mascotas: Si
+LATITUD: -0.219922
+LONGITUD: -78.512084
+---
+ID: ATR-150
+Nombre: Plaza de Santo Domingo
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Dentro de la plaza de Santo Domingo se puede encontrar el monumento al Mariscal Antonio José de Sucre y la Iglesia y convento de Santo Domingo
+Dirección: Calle Guayaquil, Rocafuerte y Bolívar
+Horario: 24 horas abierto
+Admite mascotas: Si
+LATITUD: -0.223559
+LONGITUD: -78.512862
+---
+ID: ATR-151
+Nombre: Plaza de Santa Clara
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: Antiguamente en esta plaza funcionaba el mercado de Santa Clara que posteriormente fue trasladado a un espacio más adecuado, la plaza fue reconstruida con el objetivo de brindar a la ciudad un espacio libre y que permita admirar la Iglesia y Convento d
+Dirección: Calle Cuenca, Rocafuerte y Benalcázar
+Horario: 24 horas abierto
+Admite mascotas: Si
+LATITUD: -0.221969
+LONGITUD: -78.515881
+---
+ID: ATR-153
+Nombre: Reserva del Bosque Nublado de Santa Lucia
+Categoría: Atractivo Natural
+Parroquia: Nanegal
+Descripción: La reserva conserva 720 hectáreas y el 80% esta cubierta de bosque primario. Los servicios que se ofrecen cumple con los criterios de sustentablidad y turismo comunitario.
+Dirección: Barrio La Delicia, Calle Kennedy s/n, Nanegal 079414
+Horario: lunes a domingo 8h00 - 17h00
+Admite mascotas: No
+LATITUD: 0.139282
+LONGITUD: -78.612827
+---
+ID: ATR-155
+Nombre: Museo Nacional del Ecuador (MUNA)
+Categoría: Atractivo Cultural
+Parroquia: Itchimbia
+Descripción: El MUNA conserva y exhibe arte e historia ecuatorianos, liderando la Red Ecuatoriana de Museos, fomentando la integración cultural.
+Dirección: El Ejido, Av. Patria, 12 de Octubre.
+Horario: 09h00 a 17h00 Último grupo ingresa a las 16:30.
+Admite mascotas: No
+LATITUD: -0.210728
+LONGITUD: -78.494863
+---
+ID: ATR-160
+Nombre: Refugio de Vida Silvestre Pasochoa
+Categoría: Atractivo Natural
+Parroquia: Amaguaña
+Descripción: El Refugio de Vida Silvestre Pasochoa es uno de los espacios naturales mejor conservados cerca de Quito, ubicado en las faldas del volcán Pasochoa a unos 45–60 minutos de la ciudad. Este bosque andino protegido resguarda una gran diversidad de aves, o
+Dirección: Amaguaña
+Horario: Lunes a domingo: 08h00 – 17h00 Ingreso generalmente permitido hasta las 16h00
+LATITUD: -0.422111
+LONGITUD: -78.520097
+---
+ID: ATR-166
+Nombre: Reserva Mashpi Pintor Ortega Maila
+Categoría: Atractivo Natural
+Parroquia: Pacto
+Descripción: Reserva Mashpi Pintor Ortega Maila, es un sitio ecológico considerado una de las áreas con mayor biodiversidad del planeta, aquí también se encuentra la residencia del artista ecuatoriano Ortega Maila, pintor y escultor destacado del siglo XXI.
+Dirección: Pacto, Ecuador
+Horario: Lunes a Domingo 8:00 a.m. - 5:00 p.m.
+LATITUD: 0.159355
+LONGITUD: -78.855541
+---
+ID: ATR-170
+Nombre: Museo Templo del Sol Pintor Cristobal Orteaga
+Categoría: Atractivo Cultural
+Parroquia: San Antonio
+Descripción: Una majestuosa construcción de piedra exhibe piezas precolombinas y obras del pintor Cristóbal Ortega en 500 metros cuadrados de espacio, construidos con andesita.
+Dirección: al lado del mirador de la RG Pululahua
+Horario: Lunes a domingos: 09:00 a 17:00
+LATITUD: 0.023257
+LONGITUD: -78.481160
+---
+ID: ATR-177
+Nombre: Parque Ecológico Los Algarrobos
+Categoría: Atractivo Natural
+Parroquia: Cumbayá
+Descripción: Se puede disfrutar de las hectáreas que lo rodean, en un ecosistema de bosque seco interandino, donde los principales bosques son los algarrobos, cholán, guarango y kishuar.
+Dirección: Gral. Eloy Alfaro, Quito 170902
+Horario: Todos los días
+LATITUD: -0.206884
+LONGITUD: -78.420083
+---
+ID: ATR-181
+Nombre: Volcán Guagua Pichincha
+Categoría: Atractivo Natural
+Parroquia: Lloa
+Descripción: El guagua Pichincha posee una altitud de 4794 msnm. Localizado al noroeste de la comunidad de Lloa y un poco al sur del Rucu Pichincha.
+Dirección: Lloa
+Horario: Todos los días
+LATITUD: -0.168773
+LONGITUD: -78.612335
+---
+ID: ATR-187
+Nombre: Cascada de la Piragua
+Categoría: Atractivo Natural
+Parroquia: Nanegal
+Descripción: Referente turístico en Nanegal que destaca por su salto natural de 70 metros. Ofrece infraestructura de miradores y servicios diseñados para el descanso y la conservación. Al final una gran posa ideal para el descanso, cuenta con señalización, bater
+Dirección: Nanegal, vía al estadio.
+Horario: Todos los días 9:00 a 17:30
+LATITUD: 0.140242
+LONGITUD: -78.683843
+---
+ID: ATR-194
+Nombre: Iglesia y Parque Central de Perucho
+Categoría: Atractivo Cultural
+Parroquia: Perucho
+Descripción: La Iglesia de Perucho es el primer templo de madera construido en Ecuador, fue fundada en 1542. Existen únicamente dos templos de este tipo en todo el país.
+Dirección: Perucho
+LATITUD: 0.109012
+LONGITUD: -78.423908
+---
+ID: ATR-195
+Nombre: Parque Nacional Cayambe Coca
+Categoría: Atractivo Natural
+Parroquia: Pifo
+Descripción: Relieve irregular, con empinadas pendientes, que encierran pequeños valles en forma de “U” y “V” que se van ampliando a medida que avanzan hacia el este.
+Dirección: Pifo
+LATITUD: -0.072497
+LONGITUD: -77.836748
+---
+ID: ATR-198
+Nombre: Laguna de Secas
+Categoría: Atractivo Natural
+Parroquia: Píntag
+Descripción: Ubicada a 10 minutos de Micacocha. Ahí, es necesario ascender una pequeña montaña rocosa para tomar una lancha a motor. Se puede realizar un paseo por la laguna, el recorrido dura 45 minutos. El sonido de las aves, del agua y del viento otorgan una se
+Dirección: Píntag
+LATITUD: -0.447893
+LONGITUD: -78.328362
+---
+ID: ATR-200
+Nombre: Volcán Antisana
+Categoría: Atractivo Natural
+Parroquia: Píntag
+Descripción: Es un gran estrato volcán compuesto, potencialmente activo, cubierto por glaciares y ubicado en la Cordillera Real del Ecuador, unos 50 km al sureste de Quito. Su cumbre alcanza 5758 m con un edificio basal de 13 km de diámetro ligeramente elongado en
+Dirección: Píntag
+LATITUD: -0.483910
+LONGITUD: -78.141723
+---
+ID: ATR-203
+Nombre: Pomasquinde
+Categoría: Atractivo Cultural
+Parroquia: Pomasqui
+Descripción: Es un santuario donde habitan alrededor de 29 especies de aves, ubicado en Pomasqui. Posee una maravillosa área que se puede recorrer junto con los guías para poder avistar flora y fauna propia del lugar.
+Dirección: Pomasqui
+LATITUD: -0.055911
+LONGITUD: -78.457365
+---
+ID: ATR-209
+Nombre: Centro Ecocultural Ñukanchik Yuyak
+Categoría: Atractivo Cultural
+Parroquia: Yaruquí
+Descripción: El Centro Eco Cultural "Ñukanchik Yuyay" promueve la preservación y difusión de la identidad cultural a través de diversas expresiones artísticas y tradiciones.
+Dirección: Yaruquí
+LATITUD: -0.166190
+LONGITUD: -78.329200
+---
+ID: ATR-211
+Nombre: Museo Casa del Alabado
+Categoría: Atractivo Cultural
+Parroquia: Centro Histórico
+Descripción: El Museo Casa del Alabado exhibe una colección de 5000 piezas arqueológicas, revelando la riqueza de culturas como Valdivia, Chorrera y Jama Coaque.
+Dirección: Calle Cuenca N1-41, entre Bolívar y Rocafuerte. Centro Histórico de Quito.
+Horario: Miércoles a domingo 9h00 a 17h00 Lunes y martes bajo reserva
+Admite mascotas: Si
+LATITUD: -0.221355
+LONGITUD: -78.515879
+---
+ID: ATR-213
+Nombre: Mercado Artesanal
+Categoría: Atractivo Cultural
+Parroquia: Mariscal Sucre
+Descripción: El Mercado Artesanal ofrece productos hechos a mano como tejidos, joyas, peluches y otras artesanías tradicionales de Ecuador.
+Dirección: Calle Reina Victoria y Juan León Mera
+Horario: Todos los días 8:00 - 18:45
+Admite mascotas: Si
+LATITUD: -0.206881
+LONGITUD: -78.495139
+---
+ID: ATR-215
+Nombre: Palacio de la Circasiana
+Categoría: Atractivo Cultural
+Parroquia: Belisario Quevedo
+Descripción: El Palacio de La Circasiana, antigua mansión en Quito, pertenece a la familia Jijón-Caamaño, destacada en la historia aristocrática de Ecuador.
+Dirección: Av. 10 de Agosto y Colón.
+Horario: Bajo reserva
+Admite mascotas: No
+LATITUD: -0.197921
+LONGITUD: -78.496928
+---
+ID: ATR-217
+Nombre: Teleférico Quito
+Categoría: Atractivo Cultural
+Parroquia: Belisario Quevedo
+Descripción: El TelefériQo de Quito, ubicado en las estribaciones del volcán Rucu Pichincha, es uno de los teleféricos más altos de Sudamérica y uno de los sitios obligados de visita para turistas nacionales y extranjeros.
+Dirección: Fulgencio Araujo y Av. Occidental, sector de La Comuna.
+Horario: Lunes a jueves 10:00 - 18:00 Viernes 8:00 - 18:00 Sábado y domingo 8:00 - 19:00 Venta del último ticket 17:00
+Admite mascotas: Si
+LATITUD: -0.192130
+LONGITUD: -78.519529
+---
+ID: ATR-218
+Nombre: Kitu Samay Wasi
+Categoría: Atractivo Cultural
+Parroquia: Calderón
+Descripción: Kitu Samay Wasi es un espacio vital para preservar la cultura, tradiciones e identidad de la comunidad de Llano Grande. Aquí, se ofrecen talleres de bordado, ritos ancestrales e intercambio de experiencias, todo diseñado para transmitir la rica herenci
+LATITUD: -0.124079
+LONGITUD: -78.424935
+---
+ID: ATR-219
+Nombre: Zoológico de Quito
+Categoría: Atractivo Cultural
+Parroquia: Guayllabamba
+Descripción: El Zoológico de Quito, ubicado en Guayllabamba, alberga principalmente fauna ecuatoriana y promueve programas de conservación.
+Dirección: Pircapamba, y, Quito 170209
+Horario: Martes a domigos y feriadosde 09h00-16h00
+LATITUD: -0.070961
+LONGITUD: -78.358588
+---
+ID: ATR-220
+Nombre: Parque Central de Tababela
+Categoría: Atractivo Cultural
+Parroquia: Tababela
+Descripción: El Parque Central de Tababela es un espacio vibrante que combina naturaleza y comunidad. Rodeado de áreas verdes, ofrece senderos para pasear y zonas recreativas para todas las edades. Es el lugar perfecto para disfrutar de eventos culturales y activida
+Dirección: Alfonso Tobar
+Horario: 24 horas
+Admite mascotas: Si
+LATITUD: -0.185194
+LONGITUD: -78.345507
+---
+ID: ATR-221
+Nombre: Volcán Rucu Pichincha
+Categoría: Atractivo Natural
+Parroquia: Cochapamba
+Descripción: El Rucu Pichincha es un volcán inactivo del macizo Pichincha, ubicado al occidente de Quito. Con 4,696 m de altitud, es una de las cumbres más accesibles y populares, ofreciendo vistas espectaculares de la ciudad y los volcanes cercanos. Su ascenso, co
+Dirección: Av. Arnulfo Araujo s/n (subiendo desde la Av. Occidental), cerca de la intersección con la Av. Occidental, al noroccidente de Quito. Una referencia común es "Teleférico, faldas del Pichincha, subida por la Av. Occidental".
+Admite mascotas: Si
+LATITUD: -0.162743
+LONGITUD: -78.566901
+---
+ID: ATR-222
+Nombre: Mercado de Alangasi
+Categoría: Atractivo Cultural
+Parroquia: Alangasí
+Descripción: Espacio de comercialización directa que destaca por su enfoque en la soberanía alimentaria, reuniendo a pequeños productores de la zona que ofrecen productos agrícolas frescos, limpios y agroecológicos, además de una rica oferta de gastronomía tra
+Dirección: Calle Antonio José de Sucre y Juan Montalvo, parroquia de Alangasí (Referencia: A pocos metros del Parque Central e Iglesia de Alangasí).
+Horario: Día de Feria Principal (mayor afluencia y oferta agroecológica): Domingos de 06:00 a 14:00. Atención regular: Lunes a sábado de 07:00 a 16:00 (oferta más reducida).
+Admite mascotas: Si
+LATITUD: -0.307598
+LONGITUD: -78.416199
+---

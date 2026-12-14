@@ -1,0 +1,44 @@
+RUTA PATRIMONIAL QUITO — OPERADORA DE TURISMO
+GUÍA OPERATIVA DE VISITAS AL CENTRO HISTÓRICO
+(Documento ficticio para fines de evaluación del semillero. Los precios y duraciones son referenciales y no corresponden a las tarifas vigentes de cada lugar. Los horarios oficiales están en las fichas de lugares del geoportal.)
+
+1. OBJETIVO
+Dar a los guías la información necesaria para armar itinerarios a pie por el Centro Histórico de Quito.
+
+2. FORMA DE RECORRIDO
+Todos los itinerarios del Centro Histórico se hacen a pie. Velocidad de planificación: 3,5 km/h en calles planas y 2,5 km/h en calles con pendiente (subidas a El Panecillo, San Juan, La Loma Grande y El Itchimbía).
+
+3. DURACIÓN ESTIMADA DE LA VISITA
+- Iglesias y conventos (Compañía de Jesús, San Francisco, Santo Domingo, La Merced, San Agustín, El Sagrario, Catedral): 30 minutos.
+- Museos pequeños o casas museo (Casa Museo María Augusta Urrutia, Casa Museo Manuela Sáenz, Museo del Pasillo, Museo Camilo Egas): 40 minutos.
+- Museos grandes (Museo de la Ciudad, Centro Cultural Metropolitano, Museo Alberto Mena Caamaño, Museo Casa del Alabado, Yaku Parque Museo del Agua): 75 minutos.
+- Plazas (Plaza Grande, Plaza de San Francisco, Plaza de Santo Domingo, Plaza de Santa Clara): 15 minutos.
+- Mercados (Mercado Central, Mercado de San Francisco): 45 minutos, incluido un plato típico.
+- Basílica del Voto Nacional con subida a las torres: 60 minutos.
+- Monumento Virgen de El Panecillo: 45 minutos (se recomienda subir en taxi; ver sección 7).
+
+4. PRECIOS REFERENCIALES DE ENTRADA
+- Plazas, Catedral en horario de culto y mercados: gratis.
+- Iglesias con museo o recorrido guiado: USD 5,00.
+- Museos pequeños y casas museo: USD 3,00.
+- Museos grandes: USD 4,00.
+- Basílica del Voto Nacional (torres): USD 3,00.
+Estudiantes con carné y personas adultas mayores pagan la mitad. Niños menores de 6 años no pagan.
+
+5. NIVEL DE INTERÉS DEL TURISTA
+El "puntaje de interés" de un lugar para un turista es la similitud coseno entre la descripción del lugar y los gustos que el turista expresó. Un lugar con similitud menor a 0,35 no se recomienda.
+
+6. REGLAS PARA ARMAR UN ITINERARIO
+- No se programa una visita a un lugar cerrado a la hora estimada de llegada.
+- Entre las 13:00 y las 14:30 se reserva al menos 45 minutos para almorzar (en un mercado o restaurante).
+- Un itinerario no debe tener más de 2 museos grandes seguidos.
+- Si los lugares que pidió el turista no caben en el tiempo disponible, el guía propone cuáles quitar, empezando por los de menor puntaje de interés.
+
+7. EL PANECILLO
+No se recomienda subir caminando a El Panecillo. Se planifica en taxi desde la Plaza de Santo Domingo (10 minutos, costo referencial USD 3,00 por trayecto).
+
+8. LUNES
+Muchos museos del Centro Histórico cierran los lunes. Los lunes conviene priorizar iglesias, plazas y mercados.
+
+9. DATOS OBLIGATORIOS PARA RESERVAR UN ITINERARIO
+Para reservar un itinerario se requiere: nombre del turista, fecha, hora de inicio, punto de inicio, número de personas, lista de lugares en orden de visita con hora estimada de llegada, duración total y costo total de entradas. Si falta cualquiera de estos datos, el itinerario no puede reservarse.

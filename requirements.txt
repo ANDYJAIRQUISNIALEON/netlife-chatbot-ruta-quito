@@ -1,0 +1,11 @@
+streamlit
+langchain
+langchain-google-genai
+langchain-chroma
+chromadb
+langgraph
+osmnx
+scikit-learn
+folium
+pandas
+tzdata

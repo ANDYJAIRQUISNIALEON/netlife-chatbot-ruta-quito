@@ -4,6 +4,9 @@ Asistente turístico para el **Centro Histórico de Quito**. El turista dice dó
 
 Construido con **LangChain + Gemini** (solo por API, sin modelos locales).
 
+## 🎥 Despliege en streamlit
+https://chatbot-ruta-patrimonial-quito.streamlit.app/#guia-quiteno-ruta-patrimonial-quito
+
 ## 🎥 Video del proyecto
 https://drive.google.com/drive/folders/1TVisz3qhUFsjOKLJXVteUab-znzXAyEz?usp=sharing
 

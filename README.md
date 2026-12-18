@@ -1,4 +1,4 @@
-# 🏛️ Ruta Patrimonial Quito — Guía turístico con agentes (Equipo 4)
+# 🏛️ Ruta Patrimonial Quito — Guía turístico con agentes (Equipo ?)
 
 Asistente turístico para el **Centro Histórico de Quito**. El turista dice dónde está, cuánto tiempo tiene y qué le gusta, y el asistente le arma un recorrido a pie, resuelve sus dudas, identifica un lugar por la foto de una placa y registra la reserva.
 

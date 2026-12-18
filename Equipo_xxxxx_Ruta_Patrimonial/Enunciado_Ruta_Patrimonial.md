@@ -1,4 +1,4 @@
-# 🏛️ Equipo 4 — Ruta Patrimonial Quito: Guía Turístico con Agentes LangChain + Gemini
+# 🏛️ Equipo ? — Ruta Patrimonial Quito: Guía Turístico con Agentes LangChain + Gemini
 
 **Ruta Patrimonial Quito** es una operadora de turismo del Centro Histórico. Sus guías reciben a diario turistas con poco tiempo y muchas preguntas:
 
